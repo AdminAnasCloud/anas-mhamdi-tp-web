@@ -1,0 +1,53 @@
+.box{
+  width: 60%;
+  height: 650px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  background-image: url("images/bg.PNG");
+  background-size: cover;
+  background-position: center;
+}
+.box_game{
+  width: 60%;
+  height: 550px;
+  background-color: rgba(0,0,0,0.5);
+  position: relative;
+  left: 180px;
+  top: 20px;
+  text-align: center;
+}
+.box_game h1{
+  color: white;
+  font-size: 45px;
+}
+.box_game p{
+  color: bisque;
+  font-size: 30px;
+}
+button{
+  width: 150px;
+  padding: 5px;
+  font-weight: bold;
+  margin: 5px;
+}
+button:hover{cursor: pointer;}
+.img_rep img{
+  width: 150px;
+  height: 120px;
+}
+.img_rep h2{
+  color: whitesmoke;
+}
+#res{
+  font-size: 40px;
+  color: beige;
+}
+#r{
+  background-color: white;
+  font-size: 30px;
+  border-radius: 25px;
+  font-weight: bold;
+  color: rgba(0,0,0,0.5);
+}

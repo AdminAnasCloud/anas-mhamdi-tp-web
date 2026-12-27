@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BENN'ART - Restaurant</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="Gemini_Generated_Image_cff4021b7a00a0ff.png">
+</head>
+<body>
+
+    <header>
+        <img src="img.png" alt="" id="img11">
+        
+        
+        <button id="menu-btn" aria-label="Ouvrir le menu">☰</button>
+        <nav id="navbar">
+            <a href="#accueil">Accueil</a>
+            <a href="#menu">Menu</a>
+            <a href="#apropos">À propos</a>
+            <a href="#reservation">Réservation</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="accueil">
+            <h2>Bienvenue chez BENN'ART</h2>
+            <p>Découvrez nos délicieux plats préparés avec amour.</p>
+            <a href="#menu" class="btn">Voir notre menu</a>
+        </section>
+
+        <section id="menu">
+            <h2>Notre Menu</h2>
+            <div class="plats">
+                <article class="plat">
+                    <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=500" alt="">
+                    <h3>Pizza Margherita</h3>
+                    <p>Tomate, fromage et basilic.</p>
+                    <p class="prix">18 DT</p>
+                </article>
+
+                <article class="plat">
+                    <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=500" alt="">
+                    <h3>Hamburger</h3>
+                    <p>Pain, viande, fromage et salade.</p>
+                    <p class="prix">15 DT</p>
+                </article>
+
+                <article class="plat">
+                    <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?w=500" alt="">
+                    <h3>Pâtes</h3>
+                    <p>Pâtes avec sauce tomate.</p>
+                    <p class="prix">25 DT</p>
+                </article>
+
+                <article class="plat">
+                    <img src="unnamed.jpg" alt="">
+                    <h3>Sandwich</h3>
+                    <p>specialité viande hachée</p>
+                    <p class="prix">18 DT</p>
+                </article>
+                <article class="plat">
+                    <img src="unnamed2.jpg" alt="">
+                    <h3>baguettes farcies</h3>
+                    <p>Poulet / escalope panée/ Chawarma / kabeb / thon </p>
+                    <p class="prix">18 DT</p>
+                </article>
+                <article class="plat">
+                    <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?w=500" alt="">
+                    <h3>Spaghetti</h3>
+                    <p>bolognese / escalope / fruits de mer / pesto </p>
+                    <p class="prix">40 DT</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="apropos">
+            <h2>À propos de nous</h2>
+            <p>
+                BENN'ART est un restaurant qui propose des plats délicieux
+                dans une ambiance agréable. Notre objectif est de satisfaire nos clients.
+            </p>
+        </section>
+
+        <section id="reservation">
+            <h2>Réserver une table</h2>
+            <form id="form-reservation" >
+                <label for="nom">Nom :</label>
+                <input type="text" id="n" required>
+
+                <label for="date">Date :</label>
+                <input type="date" id="date" required>
+
+                <label for="cin">Cin :</label>
+                <input type="text" id="cin" required>
+
+                <label for="date">tel :</label>
+                <input type="tel" id="tel" required>
+
+                <label for="personnes">Nombre de personnes :</label>
+                <input type="number" id="personnes" required>
+
+                <button type="submit" onclick="verif()">Réserver</button>
+                <p id="message"></p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>BENN'ART - Restaurant</p>
+        <p>Téléphone : 20 201 920</p>
+        <p>Horaires : 09h00 - 00h00</p>
+        <p>© 2026 BENN'ART</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

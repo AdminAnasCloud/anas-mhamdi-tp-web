@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convertisseur de devises</title>
+    <link rel="stylesheet" href="conv.css">
+</head>
+<body>
+
+    <header>
+        <h1>Convertisseur de devises</h1>
+        <p>Convertissez vos monnaies facilement</p>
+    </header>
+
+    <main>
+        <section class="convertisseur">
+
+            <h2>Conversion de devises</h2>
+
+            <label for="montant">Montant</label>
+            <input type="number" id="montant"
+                   placeholder="Entrez un montant" min="0">
+
+            <div class="devises">
+
+                <div>
+                    <label for="deviseDepart">De</label>
+                    <select id="deviseDepart">
+                        <option value="TND">TND - Dinar tunisien</option>
+                        <option value="EUR">EUR - Euro</option>
+                        <option value="USD">USD - Dollar américain</option>
+                        <option value="GBP">GBP - Livre sterling</option>
+                        <option value="CAD">CAD - Dollar canadien</option>
+                        <option value="SAR">SAR - Riyal saoudien</option>
+                    </select>
+                </div>
+
+                <button type="button" id="inverser">⇄</button>
+
+                <div>
+                    <label for="deviseArrivee">Vers</label>
+                    <select id="deviseArrivee">
+                        <option value="EUR">EUR - Euro</option>
+                        <option value="TND">TND - Dinar tunisien</option>
+                        <option value="USD">USD - Dollar américain</option>
+                        <option value="GBP">GBP - Livre sterling</option>
+                        <option value="CAD">CAD - Dollar canadien</option>
+                        <option value="SAR">SAR - Riyal saoudien</option>
+                    </select>
+                </div>
+
+            </div>
+            <button type="button" id="convertir">
+                Convertir
+            </button>
+
+            <div id="resultat">
+                Le résultat apparaîtra ici
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+        <p style="color: red; font-weight: bold;">By anas mhamdi</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="icone/icone.png">
+  <title>ورقة حجرة مقص</title>
+</head>
+<body>
+  <div class="box">  
+    <div class="box_game">
+      <h1 dir="rtl">ciseaux - feuille -pierre</h1>
+      <p dir="rtl">choisissez :</p>
+      <button onclick="playGame('ciseaux')">✂️ ciseaux</button>
+      <button onclick="playGame('feuille')">📄 feuille</button>
+      <button onclick="playGame('pierre')">🪨 pierre</button>
+      <div class="img_rep">
+        <h2> computer</h2>
+        <img src="images/img1.png" alt="rep" id="img"> <br>
+        <span id="res"></span>
+        <br>
+        <input type="reset" value="Réinitialiser" id="r">
+      </div>
+    </div>
+  </div>
+  <script>
+    /*
+      cas générale : nb alea entre [a,b]
+      Math.floor(Math.random()*(b-a+1))+a
+    
+    function playGame(playerChoice) {
+      //  فائز  متعادل خاسر
+    choice=["scissors","paper","rock"] 
+    nbalea = Math.floor(Math.random()*choice.length); // nb alea entre 0 et 2 
+    ComputerChoice=choice[nbalea]; 
+    switch(ComputerChoice){
+      case "scissors":src="images/img4.png";break;
+      case "paper":src="images/img3.png";break;
+      case "rock":src="images/img2.jpg";break;
+    } 
+    //Affectation 
+    document.getElementById("img").src=src; 
+    if((playerChoice=="scissors" && ComputerChoice=="paper") ||
+     (playerChoice=="paper" && ComputerChoice=="rock") ||
+     (playerChoice=="rock" && ComputerChoice=="scissors")){
+      // rbehna  &#128526
+      document.getElementById("res").innerHTML="فائز &#128526"
+     }else if(playerChoice == ComputerChoice){
+      // met3adlin &#128517
+      document.getElementById("res").innerHTML="متعادل &#128517"
+     }else{
+      // khserna &#128545
+      document.getElementById("res").innerHTML="خاسر &#128545"
+     }
+  }*/
+  </script>
+</body>
+<script src="js.js"></script>
+</html>

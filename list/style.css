@@ -1,0 +1,169 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f4f7;
+    color: #222;
+}
+
+.entete {
+    padding: 25px 15px;
+    text-align: center;
+    color: white;
+    background-color: #245b8f;
+}
+
+.entete h1 {
+    margin: 0 0 8px;
+}
+
+.entete p {
+    margin: 0;
+}
+
+.contenu {
+    width: 90%;
+    max-width: 700px;
+    margin: 30px auto;
+}
+
+.ajout-section,
+.liste-section {
+    margin-bottom: 20px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    margin-top: 0;
+}
+
+#formulaire-tache label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.ligne-ajout {
+    display: flex;
+    gap: 8px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    padding: 11px;
+    border: 1px solid #999;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 14px;
+    border: 0;
+    border-radius: 5px;
+    background-color: #245b8f;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #173f66;
+}
+
+button:focus,
+input:focus {
+    outline: 3px solid #f0b429;
+    outline-offset: 2px;
+}
+
+#nombre-taches {
+    font-weight: bold;
+}
+
+.filtres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 15px 0;
+}
+
+.filtre.actif {
+    background-color: #173f66;
+}
+
+.liste-taches {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.tache {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+    padding: 12px;
+    background-color: #edf1f5;
+    border-radius: 6px;
+}
+
+.nom-tache {
+    flex: 1;
+    min-width: 120px;
+    overflow-wrap: anywhere;
+}
+
+.nom-tache.terminee {
+    color: #555;
+    text-decoration: line-through;
+}
+
+.bouton-supprimer {
+    background-color: #b52b35;
+}
+
+.bouton-supprimer:hover {
+    background-color: #861e26;
+}
+
+.message-vide {
+    color: #555;
+}
+
+.pied-page {
+    padding: 15px;
+    text-align: center;
+    color: #555;
+}
+
+@media (max-width: 480px) {
+    .contenu {
+        width: 94%;
+        margin: 18px auto;
+    }
+
+    .ajout-section,
+    .liste-section {
+        padding: 15px;
+    }
+
+    .ligne-ajout {
+        flex-direction: column;
+    }
+
+    .ligne-ajout button {
+        width: 100%;
+    }
+
+    .tache {
+        align-items: stretch;
+    }
+}
